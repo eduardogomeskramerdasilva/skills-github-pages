@@ -4,3 +4,5 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+- name: Checkout
+  uses: actions/checkout@v7.0.1
